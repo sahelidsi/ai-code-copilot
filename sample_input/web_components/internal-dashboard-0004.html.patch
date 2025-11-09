@@ -1,0 +1,46 @@
+/* RATIONALE: Added missing `lang` attribute to <html> for accessibility and SEO. Added alt to <img> ("Internal dashboard hero"). Inserted SEO-friendly JSON-LD WebPage snippet. */
+/* AI_CONTENT_ADDED: yes */
+Index: internal-dashboard-0004.html
+===================================================================
+--- internal-dashboard-0004.html
++++ internal-dashboard-0004.html
+@@ -1,12 +1,19 @@
+ <!doctype html>
+-<html>
++<html lang="en-US">
+   <head>
+     <title>Internal Dashboard 0004</title>
+     <meta name="description" content="Enterprise dashboard for internal metrics">
+     <link rel="canonical" href="~/internal-dashboard-0004">
+     <link rel="stylesheet" href="/styles/internal-dashboard-0004.css">
+-  </head>
++  
++<script type="application/ld+json">{
++  "@context": "https://schema.org",
++  "@type": "WebPage",
++  "name": "internal-dashboard-0004.html",
++  "description": "Enterprise dashboard for internal metrics"
++}</script>
++</head>
+   <body>
+     <header id="header">
+       <h1>Internal Dashboard 0004</h1>
+       <nav>
+@@ -15,15 +22,15 @@
+       </nav>
+     </header>
+     <main>
+       <section class="hero">
+-        <img src="/assets/internal-dashboard-0004-hero.png" />
++        <img src="/assets/internal-dashboard-0004-hero.png" alt="Internal dashboard hero">
+         <h2>Overview</h2>
+         <p>This is an enterprise dashboard</p>
+       </section>
+       <section class="list">
+         <ul>
+-          <li >Item A</li>
++          <li>Item A</li>
+           <li id="itemB">Item B</li>
+         </ul>
+       </section>
+     </main>
